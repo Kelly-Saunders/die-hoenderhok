@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Die Hoenderhok | Rustic Restaurant, Bar &amp; Function Venue — Virginia, Free State</title>
+  <meta name="description" content="Die Hoenderhok — Roer Jou Voete! Rustic South African family restaurant, bar, and function venue next to the Sand River on La Riviera Road, Virginia, Free State. Home of The Rustic Chick kitchen, Saturday parkrun, weddings, birthdays, corporate events, and biker day jols.">
+  <meta name="keywords" content="Die Hoenderhok, Virginia Free State restaurant, function venue Virginia, The Rustic Chick, La Riviera Road, Sand River venue, Virginia parkrun, wedding venue Free State, biker venue Free State">
+  <meta name="author" content="Die Hoenderhok">
+  <meta name="geo.region" content="ZA-FS">
+  <meta name="geo.placename" content="Virginia, Free State">
+
+  <!-- Open Graph / WhatsApp & Facebook Link Preview -->
+  <meta property="og:type" content="restaurant.restaurant">
+  <meta property="og:title" content="Die Hoenderhok — Restaurant, Bar &amp; Function Venue | Virginia, Free State">
+  <meta property="og:description" content="Roer Jou Voete! Great food from The Rustic Chick kitchen, ice-cold drinks, and unforgettable functions next to the Sand River in Virginia.">
+  <meta property="og:image" content="Website/Logo.png">
+  <meta property="og:locale" content="en_ZA">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="Website/Logo.png">
+  <link rel="apple-touch-icon" href="Website/Logo.png">
+
+  <!-- Google Fonts: Bitter (Rustic Serif Display) & Plus Jakarta Sans (Clean Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Local SEO JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Die Hoenderhok",
+    "alternateName": "Die Hoenderhok Events Venue & Restaurant",
+    "description": "Rustic South African family restaurant, bar, and function venue next to the Sand River in Virginia, Free State. Featuring The Rustic Chick kitchen, weekly Saturday parkrun, private functions, corporate events, and biker gatherings.",
+    "image": "Website/Logo.png",
+    "logo": "Website/Logo.png",
+    "telephone": "+27832574708",
+    "priceRange": "R25 - R130",
+    "servesCuisine": ["South African", "Grill", "Burgers", "Breakfast", "Baskets"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "La Riviera Road",
+      "addressLocality": "Virginia",
+      "addressRegion": "Free State",
+      "postalCode": "9430",
+      "addressCountry": "ZA"
+    },
+    "sameAs": [
+      "https://www.facebook.com/p/Die-Hoenderhok-100090349167832/"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Wednesday", "Thursday"],
+        "opens": "12:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Friday",
+        "opens": "12:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "09:00",
+        "closes": "15:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Die Hoenderhok Home">
+        <img src="Logo.png" alt="Die Hoenderhok Logo" class="brand-logo" width="52" height="52">
+        <div class="brand-text">
+          <span class="brand-name">Die Hoenderhok</span>
+          <span class="brand-tagline">Roer Jou Voete &bull; Est. 2022</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#find-us">Find Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#hours-card" class="status-pill status-pill--header" data-restaurant-status-pill title="View Trading Hours">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-label">Checking...</span>
+        </a>
+        <a href="#" class="btn btn--whatsapp btn--sm js-contact-whatsapp" target="_blank" rel="noopener noreferrer">
+          Contact Us
+        </a>
+        <button type="button" class="btn btn--primary btn--sm js-open-booking-modal">
+          Book an Event
+        </button>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#menu" class="mobile-nav-link">Menu</a>
+        <a href="#events" class="mobile-nav-link">Events &amp; Functions</a>
+        <a href="#gallery" class="mobile-nav-link">Gallery</a>
+        <a href="#find-us" class="mobile-nav-link">Find Us &amp; Hours</a>
+      </nav>
+      <div class="mobile-drawer-actions">
+        <button type="button" class="btn btn--primary btn--full js-open-booking-modal">Book an Event</button>
+        <a href="#" class="btn btn--whatsapp btn--full js-contact-whatsapp" target="_blank" rel="noopener noreferrer">Contact Us on WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" aria-label="Welcome to Die Hoenderhok">
+      <div class="hero-bg" style="background-image: url('Core6.jpg');" role="img" aria-label="Die Hoenderhok rustic indoor function hall with fairy lights and wine barrels"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span>Virginia, Free State &bull; Next to the Sand River</span>
+        </div>
+
+        <h1 class="hero-title">Die Hoenderhok</h1>
+        <p class="hero-subtitle">
+          <strong>Roer Jou Voete!</strong> A rustic South African restaurant, bar, and function venue serving hearty favourites from <em>The Rustic Chick</em> kitchen, cold drinks, and unforgettable Free State hospitality.
+        </p>
+
+        <!-- Live Restaurant Status Card -->
+        <div class="hero-status-card" id="heroStatusCard" aria-live="polite">
+          <div class="hero-status-top">
+            <span class="status-badge" data-restaurant-badge>
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-restaurant-state>Checking hours...</span>
+            </span>
+            <span class="hero-status-tz">SAST (UTC+2)</span>
+          </div>
+          <p class="hero-status-detail" data-restaurant-detail>Loading live Virginia trading hours...</p>
+        </div>
+
+        <div class="hero-ctas">
+          <button type="button" class="btn btn--primary btn--lg js-open-booking-modal">
+            Book an Event
+          </button>
+          <a href="#" class="btn btn--whatsapp btn--lg js-contact-whatsapp" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.22 8.22 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.19 8.19 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24m4.52 10.22c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.24 3.75.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29"/></svg>
+            Contact Us
+          </a>
+          <a href="#menu" class="btn btn--outline-light btn--lg">Explore Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & ATMOSPHERE ==================== -->
+    <section class="section section--cream" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy">
+            <span class="eyebrow">Welcome to Die Hoenderhok</span>
+            <h2 class="section-title">Good Food, Good Vibes &amp; Country Hospitality by the Sand River</h2>
+            <p class="lead">
+              Tucked away on La Riviera Road alongside the Sand River in Virginia, <strong>Die Hoenderhok</strong> is where locals, families, and travellers gather to unwind, laugh around the fire, and enjoy honest South African comfort food.
+            </p>
+            <p>
+              Whether you're kicking off your Saturday morning with the weekly <strong>Die Hoenderhok 5 km parkrun</strong> and a fresh cup of coffee at <strong>Rustic Chick</strong>, pulling in with your bike club for a weekend jol, or celebrating life's big milestones under our fairy-lit rafters — there is always a warm welcome waiting.
+            </p>
+
+            <div class="highlights-grid">
+              <div class="highlight-item">
+                <div class="highlight-icon" aria-hidden="true">&#9749;</div>
+                <div>
+                  <h3>Saturday Parkrun &amp; Coffee</h3>
+                  <p>Official weekly 5 km Die Hoenderhok parkrun host with breakfast &amp; coffee at Rustic Chick from 07:00.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon" aria-hidden="true">&#128106;</div>
+                <div>
+                  <h3>Family &amp; Kid-Friendly</h3>
+                  <p>Open green lawns, dedicated kiddies menu, and a safe, relaxed country atmosphere for all ages.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon" aria-hidden="true">&#9855;</div>
+                <div>
+                  <h3>Accessible &amp; Convenient</h3>
+                  <p>Wheelchair-accessible facilities, ample on-site parking for cars &amp; bikes, and card payments accepted.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon" aria-hidden="true">&#128293;</div>
+                <div>
+                  <h3>Boma Fires &amp; River Views</h3>
+                  <p>Enjoy open-air braai decks overlooking the Sand River trees and cosy evening fires.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-visuals">
+            <figure class="about-photo about-photo--main">
+              <img src="Core1.jpg" alt="Die Hoenderhok outdoor brick braai patio overlooking the lush Sand River trees" loading="lazy">
+              <figcaption>Open-air braai deck overlooking the Sand River canopy</figcaption>
+            </figure>
+            <figure class="about-photo about-photo--accent">
+              <img src="Core3.jpg" alt="Evening boma bonfire burning warmly at Die Hoenderhok" loading="lazy">
+              <figcaption>Warm evening boma fires</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== OFFICIAL MENU SECTION ==================== -->
+    <section class="section section--warm" id="menu">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">The Rustic Chick Kitchen</span>
+          <h2 class="section-title">Official Menu</h2>
+          <p class="section-subtitle">
+            <em>"Good Food &bull; Good Vibes &bull; Good Rides — Ride in hungry, leave happy!"</em>
+          </p>
+        </div>
+
+        <!-- Menu Category Tabs -->
+        <div class="menu-tabs" role="tablist" aria-label="Menu Categories">
+          <button type="button" class="menu-tab is-active" role="tab" aria-selected="true" data-category="all">All Dishes</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="breakfast">Breakfast</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="starter">Starters</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="classic-burger">Classic Burgers</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="special-burger">Special Burgers</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="basket">Baskets</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-category="kiddies">Kiddies</button>
+        </div>
+
+        <!-- Interactive Menu Content (Populated & Filtered by JS, with full semantic HTML fallback) -->
+        <div class="menu-layout">
+          <div class="menu-board" id="menuBoard">
+
+            <!-- BREAKFAST -->
+            <div class="menu-category-group" data-group="breakfast">
+              <h3 class="menu-category-title">Breakfast</h3>
+              <div class="menu-items-grid">
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Kick-start Breakfast</h4>
+                    <span class="menu-price">R40</span>
+                  </div>
+                  <p>2 x bacon, 1 x egg, 1 x toast, grilled tomato and fries.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>The Morning Burnout</h4>
+                    <span class="menu-price">R50</span>
+                  </div>
+                  <p>2 x bacon, 1 x egg, 1 x cheese griller, 1 x toast, baked beans and fries.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Apex Breakfast</h4>
+                    <span class="menu-price">R75</span>
+                  </div>
+                  <p>3 x bacon, 2 x eggs, 1 x cheese griller, 2 x toast, baked beans and fries.</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- STARTERS -->
+            <div class="menu-category-group" data-group="starter">
+              <h3 class="menu-category-title">Starters</h3>
+              <div class="menu-items-grid">
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Golden O-Rings</h4>
+                    <span class="menu-price">R55</span>
+                  </div>
+                  <p>200g Crumbed Calamari Rings.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Gravel Crunchers</h4>
+                    <span class="menu-price">R45</span>
+                  </div>
+                  <p>8 x Crumbed Mushrooms.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Poultry Piston</h4>
+                    <span class="menu-price">R40</span>
+                  </div>
+                  <p>4 x Chicken Rissole.</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- CLASSIC BURGERS -->
+            <div class="menu-category-group" data-group="classic-burger">
+              <h3 class="menu-category-title">Classic Burgers</h3>
+              <div class="menu-items-grid">
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Beefy</h4>
+                    <span class="menu-price">R75</span>
+                  </div>
+                  <p>Classic beef burger served with fries.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Chicken</h4>
+                    <span class="menu-price">R80</span>
+                  </div>
+                  <p>Classic chicken burger served with fries.</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- SPECIAL BURGERS -->
+            <div class="menu-category-group" data-group="special-burger">
+              <h3 class="menu-category-title">Special Burgers</h3>
+              <div class="menu-items-grid">
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Smothered Smasher</h4>
+                    <span class="menu-price">R115</span>
+                  </div>
+                  <p>Classic beef burger served with fries in a creamy cheese sauce.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Flame Thrower</h4>
+                    <span class="menu-price">R95</span>
+                  </div>
+                  <p>Beef or Chicken burger with jalapenos, served with fries.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Biker Bomb</h4>
+                    <span class="menu-price">R115</span>
+                  </div>
+                  <p>Beef burger topped up with bacon, egg and cheese, served with fries.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Tropic Thunder</h4>
+                    <span class="menu-price">R95</span>
+                  </div>
+                  <p>Beef or Chicken burger made to perfection with pineapple pieces, served with fries.</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- BASKETS -->
+            <div class="menu-category-group" data-group="basket">
+              <h3 class="menu-category-title">Baskets</h3>
+              <div class="menu-items-grid">
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Catch &amp; Clutch</h4>
+                    <span class="menu-price">R130</span>
+                  </div>
+                  <p>2 x Crumbed Fish, calamari rings, served with fries.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Full Throttle</h4>
+                    <span class="menu-price">R110</span>
+                  </div>
+                  <p>4 x Cocktail Griller, 4 x Chicken Rings, 4 x Chicken Rissole, Russian bites, served with fries.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Featherweight Freeway</h4>
+                    <span class="menu-price">R55</span>
+                  </div>
+                  <p>10 x Chicken Bites served with fries.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Flat-Tyre Fix</h4>
+                    <span class="menu-price">R45</span>
+                  </div>
+                  <p>1 x Toasted Ham &amp; Cheese Sandwich served with fries.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>The Exhaust Pipe</h4>
+                    <span class="menu-price">R55</span>
+                  </div>
+                  <p>Russian served with fries.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Pothole Platter</h4>
+                    <span class="menu-price">R120</span>
+                  </div>
+                  <p>4 x Crumbed Mushrooms, 4 x Onion Rings, 4 x Samosa, 4 x Spring Roll, served with fries.</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- KIDDIES -->
+            <div class="menu-category-group" data-group="kiddies">
+              <h3 class="menu-category-title">Kiddies</h3>
+              <div class="menu-items-grid">
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Mini Moto</h4>
+                    <span class="menu-price">R25</span>
+                  </div>
+                  <p>Mini Bacon &amp; Cheese Pizza.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Golden Mudflaps</h4>
+                    <span class="menu-price">R25</span>
+                  </div>
+                  <p>Chips basket topped with cheese sauce.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Little Spark Plugs</h4>
+                    <span class="menu-price">R45</span>
+                  </div>
+                  <p>4 x Mini Grillers served with 100g fries.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item-head">
+                    <h4>Pitstop Pops</h4>
+                    <span class="menu-price">R30</span>
+                  </div>
+                  <p>2 x Gel&uuml;gen Cheese Bites served with 100g fries.</p>
+                </article>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Official Menu Poster Card -->
+          <aside class="menu-poster-card">
+            <div class="menu-poster-thumb" id="openMenuPosterBtn" role="button" tabindex="0" aria-label="View full official menu image">
+              <img src="MenuHoenderHok.png" alt="Official Menu Poster for The Rustic Chick Restaurant at Die Hoenderhok" loading="lazy">
+              <span class="menu-poster-zoom-hint">Click to Zoom</span>
+            </div>
+            <div class="menu-poster-body">
+              <h3>Official Printed Menu</h3>
+              <p>Prefer the full illustrated menu poster? Zoom in full screen or download a copy to share with friends on WhatsApp.</p>
+              <div class="menu-poster-actions">
+                <button type="button" class="btn btn--dark btn--full" id="viewMenuLightboxBtn">
+                  View Full Menu Image
+                </button>
+                <a href="Website/MenuHoenderHok.png" download="Die-Hoenderhok-Menu.png" class="btn btn--outline btn--full">
+                  Download Menu (PNG)
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EVENTS & FUNCTIONS SECTION ==================== -->
+    <section class="section section--dark" id="events">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow eyebrow--amber">Host With Us</span>
+          <h2 class="section-title">Events &amp; Functions</h2>
+          <p class="section-subtitle">
+            From intimate milestone birthdays and rustic weddings to corporate conferences and full-throttle biker day jols — our team tailors the space and catering to your celebration.
+          </p>
+        </div>
+
+        <div class="events-grid">
+          <article class="event-card">
+            <div class="event-card-media">
+              <img src="Core4.jpg" alt="Rustic table decor with pink roses arranged in a cast-iron potjie pot" loading="lazy">
+            </div>
+            <div class="event-card-body">
+              <h3>Birthdays &amp; Private Celebrations</h3>
+              <p>Custom rustic table styling, flexible indoor and outdoor seating, and a welcoming atmosphere for family milestones and kids' parties.</p>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card-media">
+              <img src="Core6.jpg" alt="Die Hoenderhok banquet hall dressed with black tablecloths, greenery, and fairy lights" loading="lazy">
+            </div>
+            <div class="event-card-body">
+              <h3>Weddings &amp; Formal Functions</h3>
+              <p>Fairy-lit timber ceilings, stone feature walls, oak barrels, and long banquet tables create an authentic Free State country wedding venue.</p>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card-media">
+              <img src="Core5.jpg" alt="Freshly prepared savoury catering platters from the Die Hoenderhok kitchen" loading="lazy">
+            </div>
+            <div class="event-card-body">
+              <h3>Corporate Events &amp; Catering</h3>
+              <p>Host team-building days, year-end functions, and conferences with tailored savoury platters and full catering quotations.</p>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card-media">
+              <img src="Core2.jpg" alt="Motorcycles gathered on the shaded green lawns at Die Hoenderhok" loading="lazy">
+            </div>
+            <div class="event-card-body">
+              <h3>Biker, Club &amp; Community Events</h3>
+              <p>Expansive shaded lawns, ample secure parking, great food, and cold drinks — the ultimate stop for clubs, rallies, and community days.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="events-cta-banner">
+          <div class="events-cta-copy">
+            <h3>Planning a Function in Virginia?</h3>
+            <p>
+              Our Bookings &amp; Admin Office handles quotes and event planning <strong>Monday – Friday, 09:00 – 17:00</strong>, and you can send a WhatsApp booking enquiry 24/7.
+            </p>
+          </div>
+          <button type="button" class="btn btn--primary btn--lg js-open-booking-modal">
+            Book an Event
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PHOTO GALLERY ==================== -->
+    <section class="section section--cream" id="gallery">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Life at Die Hoenderhok</span>
+          <h2 class="section-title">Venue &amp; Atmosphere Gallery</h2>
+          <p class="section-subtitle">Click any photo to view full screen.</p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button type="button" class="gallery-item" data-index="0" data-src="Website/Core6.jpg" data-caption="Our main rustic function hall dressed with fairy lights, oak barrels, and banquet tables.">
+            <img src="Core6.jpg" alt="Die Hoenderhok main function hall with banquet tables and fairy lights" loading="lazy">
+            <span class="gallery-caption">Main Function Hall</span>
+          </button>
+          <button type="button" class="gallery-item" data-index="1" data-src="Website/Core1.jpg" data-caption="Brick-paved braai patio overlooking the green Sand River tree canopy.">
+            <img src="Core1.jpg" alt="Outdoor braai patio overlooking trees next to the Sand River" loading="lazy">
+            <span class="gallery-caption">Sand River Braai Deck</span>
+          </button>
+          <button type="button" class="gallery-item" data-index="2" data-src="Website/Core3.jpg" data-caption="Evening boma fires — the heart of a true Free State kuier.">
+            <img src="Core3.jpg" alt="Blazing wood fire on brick boma at night" loading="lazy">
+            <span class="gallery-caption">Evening Boma Fires</span>
+          </button>
+          <button type="button" class="gallery-item" data-index="3" data-src="Website/Core4.jpg" data-caption="Rustic potjie-pot floral centerpieces and bespoke table styling for private events.">
+            <img src="Core4.jpg" alt="Styled celebration table with floral potjie-pot centerpiece" loading="lazy">
+            <span class="gallery-caption">Bespoke Function Styling</span>
+          </button>
+          <button type="button" class="gallery-item" data-index="4" data-src="Website/Core5.jpg" data-caption="Generous savoury snack platters prepared fresh in our kitchen for functions and corporate events.">
+            <img src="Core5.jpg" alt="Freshly prepared savoury catering platter" loading="lazy">
+            <span class="gallery-caption">Fresh Function Catering</span>
+          </button>
+          <button type="button" class="gallery-item" data-index="5" data-src="Website/Core2.jpg" data-caption="Shaded lawns and plenty of space for biker clubs, rallies, and community gatherings.">
+            <img src="Core2.jpg" alt="Motorcycles parked on the green lawn during a biker day jol" loading="lazy">
+            <span class="gallery-caption">Biker &amp; Club Gatherings</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LOCATION, TRADING HOURS & CONTACT HUB ==================== -->
+    <section class="section section--warm" id="find-us">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Visit Us in Virginia</span>
+          <h2 class="section-title">Location, Trading Hours &amp; Contact</h2>
+          <p class="section-subtitle">Easy to find off the R30 on La Riviera Road, right beside the Sand River.</p>
+        </div>
+
+        <div class="hub-grid">
+
+          <!-- Left Column: Google Maps & Written Directions -->
+          <div class="hub-card" id="map-card">
+            <div class="hub-card-header">
+              <h3>Find Die Hoenderhok</h3>
+              <span class="plus-code-badge">Plus Code: WV53+M2 Virginia</span>
+            </div>
+
+            <div class="map-embed-wrap">
+              <iframe
+                title="Die Hoenderhok on Google Maps"
+                src="https://maps.google.com/maps?q=Die+Hoenderhok,+La+Riviera+Road,+Virginia,+9430&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+
+            <div class="directions-box">
+              <p class="address-line"><strong>Address:</strong> La Riviera Road, Virginia, 9430, Free State, South Africa</p>
+              <p class="directions-text">
+                <strong>Directions from the R30:</strong> Turn into <em>Highlands Avenue</em>, turn left into <em>Voortrekker Road</em>, take the first exit at the roundabouts, and turn left onto <em>La Riviera Road</em> — look for the Die Hoenderhok sign on your left.
+              </p>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=Die+Hoenderhok,+La+Riviera+Road,+Virginia,+9430,+South+Africa" target="_blank" rel="noopener noreferrer" class="btn btn--dark btn--full">
+                Get Directions on Google Maps
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Dynamic Trading Hours, Office Hours & Contact Hub -->
+          <div class="hub-card" id="hours-card">
+            <div class="hub-card-header">
+              <h3>Restaurant Trading Hours</h3>
+              <span class="status-badge" data-restaurant-badge>
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-restaurant-state>Checking...</span>
+              </span>
+            </div>
+
+            <p class="hours-live-sub" data-restaurant-detail aria-live="polite">Calculating current SAST status...</p>
+
+            <ul class="hours-list" id="restaurantHoursList" aria-label="Weekly Restaurant Trading Hours">
+              <li data-day="1"><span>Monday</span><span>Closed</span></li>
+              <li data-day="2"><span>Tuesday</span><span>Closed</span></li>
+              <li data-day="3"><span>Wednesday</span><span>12:00 – 20:00</span></li>
+              <li data-day="4"><span>Thursday</span><span>12:00 – 20:00</span></li>
+              <li data-day="5"><span>Friday</span><span>12:00 – 22:00</span></li>
+              <li data-day="6"><span>Saturday</span><span>07:00 – 22:00</span></li>
+              <li data-day="0"><span>Sunday</span><span>09:00 – 15:00</span></li>
+            </ul>
+
+            <!-- Office Hours Status Widget -->
+            <div class="office-hours-box" aria-live="polite">
+              <div class="office-hours-head">
+                <strong>Bookings &amp; Admin Office</strong>
+                <span class="office-pill" data-office-pill>Checking...</span>
+              </div>
+              <p class="office-hours-schedule">Monday – Friday: 09:00 – 17:00 &bull; Sat–Sun: Closed (Restaurant open for dining)</p>
+              <p class="office-hours-note" data-office-note>You can send a WhatsApp booking enquiry anytime — we'll reply promptly.</p>
+            </div>
+
+            <!-- Direct Contact Links -->
+            <div class="contact-links">
+              <a href="tel:+27832574708" class="contact-link-item">
+                <span class="contact-link-label">Phone / WhatsApp</span>
+                <span class="contact-link-value">083 257 4708</span>
+              </a>
+              <a href="https://www.facebook.com/p/Die-Hoenderhok-100090349167832/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <span class="contact-link-label">Facebook Page</span>
+                <span class="contact-link-value">Die Hoenderhok &rarr;</span>
+              </a>
+            </div>
+
+            <div class="hub-cta-row">
+              <a href="#" class="btn btn--whatsapp btn--full js-contact-whatsapp" target="_blank" rel="noopener noreferrer">
+                Contact Us on WhatsApp
+              </a>
+              <button type="button" class="btn btn--primary btn--full js-open-booking-modal">
+                Book an Event
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="Logo.png" alt="Die Hoenderhok Emblem" class="footer-logo" width="84" height="84">
+        <p class="footer-tagline"><strong>Die Hoenderhok</strong> — Roer Jou Voete! Family restaurant, bar &amp; function venue next to the Sand River in Virginia, Free State.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Official Menu</a></li>
+          <li><a href="#events">Events &amp; Functions</a></li>
+          <li><a href="#gallery">Photo Gallery</a></li>
+          <li><a href="#find-us">Directions &amp; Map</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hours Summary (SAST)</h4>
+        <ul class="footer-hours">
+          <li><strong>Restaurant:</strong> Wed–Thu 12:00–20:00, Fri 12:00–22:00, Sat 07:00–22:00, Sun 09:00–15:00 (Mon–Tue Closed)</li>
+          <li><strong>Admin Office:</strong> Mon–Fri 09:00–17:00</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in Touch</h4>
+        <p class="footer-address">La Riviera Road, Virginia, 9430<br>Plus Code: WV53+M2 Virginia</p>
+        <div class="footer-actions">
+          <a href="#" class="btn btn--whatsapp btn--sm js-contact-whatsapp" target="_blank" rel="noopener noreferrer">Contact Us</a>
+          <a href="https://www.facebook.com/p/Die-Hoenderhok-100090349167832/" target="_blank" rel="noopener noreferrer" class="btn btn--outline-light btn--sm">Facebook</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="currentYear">2026</span> Die Hoenderhok, Virginia, Free State. All rights reserved.</p>
+        <p>Tel: <a href="tel:+27832574708">083 257 4708</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING QUICK-ACCESS WIDGET DOCK ==================== -->
+  <div class="floating-dock" aria-label="Quick Access Tools">
+    <a href="#hours-card" class="dock-pill" data-restaurant-status-pill title="Jump to Trading Hours">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-label">Hours</span>
+    </a>
+    <a href="#map-card" class="dock-btn dock-btn--map" title="Jump to Google Maps & Directions" aria-label="Jump to Google Maps and Directions">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7m0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5"/></svg>
+    </a>
+    <a href="#" class="dock-btn dock-btn--wa js-contact-whatsapp" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp" aria-label="Chat with Die Hoenderhok on WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.22 8.22 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.19 8.19 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24m4.52 10.22c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.24 3.75.59.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29"/></svg>
+    </a>
+  </div>
+
+  <!-- ==================== BOOK AN EVENT MODAL ==================== -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h2 id="bookingModalTitle">Book an Event at Die Hoenderhok</h2>
+          <p class="modal-office-hint" data-office-modal-hint>Checking office hours...</p>
+        </div>
+        <button type="button" class="modal-close" id="closeBookingModal" aria-label="Close booking form">&times;</button>
+      </div>
+
+      <form id="eventBookingForm" class="booking-form" novalidate>
+        <div class="form-group">
+          <label for="bookingName">Your Name <span aria-hidden="true">*</span></label>
+          <input type="text" id="bookingName" name="name" placeholder="e.g. Johan van der Merwe" required autocomplete="name">
+        </div>
+
+        <div class="form-group">
+          <label for="bookingType">Type of Event <span aria-hidden="true">*</span></label>
+          <select id="bookingType" name="eventType" required>
+            <option value="">-- Select event type --</option>
+            <option value="Birthday Party">Birthday Party</option>
+            <option value="Wedding">Wedding</option>
+            <option value="Corporate Function / Conference">Corporate Function / Conference</option>
+            <option value="Kids Party">Kids Party</option>
+            <option value="Club / Biker Event">Club / Biker Event</option>
+            <option value="Family Gathering">Family Gathering</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group is-hidden" id="otherEventGroup">
+          <label for="bookingOtherType">Please specify your event type <span aria-hidden="true">*</span></label>
+          <input type="text" id="bookingOtherType" name="otherEventType" placeholder="e.g. Year-End Function / Baby Shower">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookingDate">Event Date <span aria-hidden="true">*</span></label>
+            <input type="date" id="bookingDate" name="eventDate" required>
+          </div>
+          <div class="form-group">
+            <label for="bookingTime">Event Time <span aria-hidden="true">*</span></label>
+            <input type="time" id="bookingTime" name="eventTime" value="14:00" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="bookingGuests">Estimated Number of People <span aria-hidden="true">*</span></label>
+          <input type="number" id="bookingGuests" name="guests" min="1" placeholder="e.g. 40" required>
+        </div>
+
+        <fieldset class="form-group radio-fieldset">
+          <legend>Catering Quotation <span aria-hidden="true">*</span></legend>
+          <label class="radio-card">
+            <input type="radio" name="catering" value="will" required>
+            <span>Yes, we need a quotation for catering</span>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="catering" value="will not" required>
+            <span>No, we do not need a quotation for catering</span>
+          </label>
+        </fieldset>
+
+        <!-- Live WhatsApp Message Preview -->
+        <div class="wa-preview-box">
+          <div class="wa-preview-label">Live WhatsApp Message Preview</div>
+          <p class="wa-preview-text" id="waPreviewText"></p>
+        </div>
+
+        <p class="form-error" id="bookingFormError" role="alert" aria-live="polite"></p>
+
+        <div class="modal-footer">
+          <button type="submit" class="btn btn--whatsapp btn--lg btn--full">
+            Send Booking Enquiry via WhatsApp
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== GALLERY & MENU LIGHTBOX MODAL ==================== -->
+  <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Image Viewer" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImage">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-nav--next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
