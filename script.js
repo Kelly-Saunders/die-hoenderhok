@@ -12,7 +12,7 @@ const SITE_CONFIG = {
 
   // Day index: 0 = Sunday, 1 = Monday, ..., 6 = Saturday
   restaurantHours: {
-    0: { open: '09:00', close: '15:00' }, // Sunday
+    0: null,                               // Sunday (Closed)
     1: null,                              // Monday (Closed)
     2: null,                              // Tuesday (Closed)
     3: { open: '12:00', close: '20:00' }, // Wednesday
